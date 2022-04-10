@@ -9,7 +9,7 @@ What it'll be necessary to build this are:
 - Clean Architecture
 - SOLID
 - Rest API
-- Unit Testing (Jest)
+- TDD (Jest)
 
 
 What will be more challenging for me is gonna be Typescript and Clean Arch.
